@@ -15,7 +15,8 @@ import {
 } from '../types/gradient';
 import { autoNameGradient, normalizeHex } from './palettes';
 
-const FAVORITES_STORAGE_KEY = 'wog_favorites_v2';
+const FAVORITES_STORAGE_KEY = 'chromafield_favorites_v2';
+const LEGACY_FAVORITES_STORAGE_KEY = 'wog_favorites_v2';
 const QUERY_VERSION_PREFIX = '2.';
 
 const VALID_MODES = new Set<GradientMode>([
@@ -423,7 +424,9 @@ export function loadFavorites(): FavoriteItem[] {
     if (typeof window === 'undefined' || !window.localStorage) {
       return [];
     }
-    const raw = window.localStorage.getItem(FAVORITES_STORAGE_KEY);
+    const raw =
+      window.localStorage.getItem(FAVORITES_STORAGE_KEY) ??
+      window.localStorage.getItem(LEGACY_FAVORITES_STORAGE_KEY);
     if (!raw) return [];
 
     const parsed: unknown = JSON.parse(raw);
@@ -456,7 +459,7 @@ export function saveFavorites(items: FavoriteItem[]): void {
 
 export function exportFavoritesJson(items: FavoriteItem[]): string {
   const payload: FavoritesExportFile = {
-    app: 'world-of-gradients',
+    app: 'chromafield',
     version: 2,
     exportedAt: new Date().toISOString(),
     favorites: items.map((item) => ({

@@ -163,7 +163,7 @@ export interface FavoriteItem {
 }
 
 export interface FavoritesExportFile {
-  app: 'world-of-gradients';
+  app: 'chromafield' | 'world-of-gradients';
   version: 2;
   exportedAt: string;
   favorites: Array<{

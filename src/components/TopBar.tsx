@@ -88,7 +88,7 @@ const TOPBAR_CSS = `
 }
 `;
 
-const StripedGlobeLogo: React.FC = () => (
+const ChromaFieldLogo: React.FC = () => (
   <svg
     width="20"
     height="20"
@@ -98,26 +98,24 @@ const StripedGlobeLogo: React.FC = () => (
     style={{ flexShrink: 0, display: 'block' }}
   >
     <defs>
-      <clipPath id="wog-globe-clip">
-        <circle cx="12" cy="12" r="10" />
-      </clipPath>
+      <linearGradient id="cf-prism-grad" x1="3" y1="3" x2="21" y2="21" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#f3f2ee" stopOpacity="0.98" />
+        <stop offset="55%" stopColor="#c9c6be" stopOpacity="0.72" />
+        <stop offset="100%" stopColor="#8d8a82" stopOpacity="0.35" />
+      </linearGradient>
     </defs>
-    <circle
-      cx="12"
-      cy="12"
-      r="10"
-      fill="rgba(255, 255, 255, 0.06)"
+    <rect
+      x="2.25"
+      y="2.25"
+      width="19.5"
+      height="19.5"
+      rx="6"
+      fill="rgba(255, 255, 255, 0.05)"
       stroke="rgba(243, 242, 238, 0.28)"
-      strokeWidth="0.75"
+      strokeWidth="0.9"
     />
-    <g clipPath="url(#wog-globe-clip)">
-      <rect x="0" y="2.2" width="24" height="1.5" fill="#f3f2ee" fillOpacity="0.95" />
-      <rect x="0" y="5.2" width="24" height="1.8" fill="#f3f2ee" fillOpacity="0.9" />
-      <rect x="0" y="8.6" width="24" height="2.1" fill="#f3f2ee" fillOpacity="0.82" />
-      <rect x="0" y="12.3" width="24" height="2.2" fill="#f3f2ee" fillOpacity="0.68" />
-      <rect x="0" y="16.1" width="24" height="2.0" fill="#f3f2ee" fillOpacity="0.48" />
-      <rect x="0" y="19.6" width="24" height="2.0" fill="#f3f2ee" fillOpacity="0.28" />
-    </g>
+    <circle cx="10.2" cy="10.4" r="5.1" fill="url(#cf-prism-grad)" fillOpacity="0.9" />
+    <circle cx="14.4" cy="13.8" r="4.4" stroke="#f3f2ee" strokeOpacity="0.8" strokeWidth="1.25" />
   </svg>
 );
 
@@ -240,7 +238,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             overflow: 'hidden',
           }}
         >
-          <StripedGlobeLogo />
+          <ChromaFieldLogo />
           <span
             style={{
               display: 'inline-flex',
@@ -256,7 +254,7 @@ export const TopBar: React.FC<TopBarProps> = ({
                 letterSpacing: '-0.012em',
               }}
             >
-              World of&nbsp;
+              Chroma
             </span>
             <span
               className="font-display"
@@ -266,9 +264,10 @@ export const TopBar: React.FC<TopBarProps> = ({
                 fontWeight: 400,
                 letterSpacing: '0.005em',
                 lineHeight: 1,
+                marginLeft: 1,
               }}
             >
-              Gradients
+              Field
             </span>
           </span>
         </div>

@@ -304,7 +304,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
     try {
       const blob = await exportImageBlob(doc, scale, format, phaseRef.current);
       const nameSlug = slugify(autoNameGradient(doc));
-      downloadBlob(blob, `world-of-gradients-${nameSlug}-${outW}x${outH}.${format}`);
+      downloadBlob(blob, `chromafield-${nameSlug}-${outW}x${outH}.${format}`);
       onToast(`${format.toUpperCase()} downloaded`);
     } catch {
       onToast('Export failed');
@@ -335,7 +335,7 @@ export const ExportModal: React.FC<ExportModalProps> = ({
         const nameSlug = slugify(autoNameGradient(doc));
         downloadBlob(
           blob,
-          `world-of-gradients-${nameSlug}-${videoDims.w}x${videoDims.h}-${doc.motion.duration * loops}s.${ext}`
+          `chromafield-${nameSlug}-${videoDims.w}x${videoDims.h}-${doc.motion.duration * loops}s.${ext}`
         );
         onToast(`Video loop downloaded (.${ext})`);
       }

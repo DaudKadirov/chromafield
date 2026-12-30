@@ -3,16 +3,223 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>World of Gradients: high-end gradient maker</title>
+
+    <title>ChromaField — Free WebGL2 Filmic Gradient &amp; Optical Shader Studio (8K &amp; Video Loops)</title>
+    <meta
+      name="description"
+      content="Create filmic, high-resolution gradients in your browser with ChromaField. Six GPU WebGL2 engines (World, Flow, Mesh, Linear, Radial, Aurora), perceptual OKLab/OKLCH blending, ribbed glass, metallic sheen, halftone, Bayer dithering, film grain, 8K image export, and seamless looping videos — free, private, and no account required."
+    />
+    <meta
+      name="keywords"
+      content="gradient generator, mesh gradient maker, WebGL gradient studio, OKLab gradient, OKLCH gradient generator, ribbed glass effect, film grain gradient, halftone gradient, Bayer pixel dither, 8K wallpaper generator, seamless video loop gradient, CSS gradient generator, Tailwind color palette generator, free design tool"
+    />
+    <meta name="author" content="ChromaField Studio" />
+    <meta name="application-name" content="ChromaField" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <meta name="color-scheme" content="dark" />
+
+    <link rel="canonical" href="https://chromafield.vercel.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="text/plain" title="ChromaField LLMs Summary" href="/llms.txt" />
+    <link rel="alternate" type="text/plain" title="ChromaField Full Documentation for AI Search" href="/llms-full.txt" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ChromaField" />
+    <meta property="og:url" content="https://chromafield.vercel.app/" />
+    <meta property="og:title" content="ChromaField — Free WebGL2 Filmic Gradient &amp; Optical Shader Studio" />
+    <meta
+      property="og:description"
+      content="Design filmic gradients on GPU in real time: 6 WebGL2 engines, OKLab/OKLCH colour blending, ribbed glass, liquid sheen, Bayer dithering, 26 presets, 8K PNG/JPG/WebP export, and seamless looping videos."
+    />
+    <meta property="og:image" content="https://chromafield.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="ChromaField WebGL2 gradient studio interface showing filmic gradients, presets, and optical shader controls" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ChromaField — Free WebGL2 Filmic Gradient &amp; Optical Shader Studio" />
+    <meta
+      name="twitter:description"
+      content="Browser-based GPU gradient studio with OKLab/OKLCH blending, ribbed glass, sheen &amp; relief, pixel dithering, film grain, 8K exports, and seamless video loops. Free &amp; no sign-up."
+    />
+    <meta name="twitter:image" content="https://chromafield.vercel.app/og-image.png" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Structured Data: SoftwareApplication (Search Engines + AI Search / GEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ChromaField",
+        "alternateName": ["ChromaField Studio", "ChromaField Gradient Maker"],
+        "url": "https://chromafield.vercel.app/",
+        "image": "https://chromafield.vercel.app/og-image.png",
+        "applicationCategory": "DesignApplication",
+        "applicationSubCategory": "Gradient & Shader Design Tool",
+        "operatingSystem": "Any (WebGL2 Browser)",
+        "browserRequirements": "Requires a modern browser with WebGL2 support (Chrome, Edge, Safari, Firefox).",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "ChromaField is a free, browser-based WebGL2 gradient and optical shader studio inspired by contemporary filmic colour craft. It renders 6 procedural gradient engines in 16-bit floating-point colour (OKLab and OKLCH), applies resolution-independent optical and print effects, and exports pin-sharp PNG/JPG/WebP artwork up to 8K+ as well as seamless looping videos with zero sign-up or watermarks.",
+        "featureList": [
+          "6 real-time WebGL2 GPU gradient engines: World, Flow (Smooth, Silk, Ridged, Billow), Interactive Mesh (up to 8 draggable points), Linear, Radial, and Aurora",
+          "Perceptual OKLab (Natural) and OKLCH (Vivid) colour interpolation with smooth or stepped transitions",
+          "Light on dark luminous compositing mode with custom background colour and glow gamma",
+          "9 resolution-independent post-processing effects: Analogue Film Grain (mono & colour), Ribbed Glass refraction, Sheen & Relief metallic lighting, Pixel mosaic, Split bands, Halftone print screen, Vignette, 8x8 Bayer Pixel Dither with gap, and OKLab Colour Correction",
+          "Seamless periodic loop Motion engine (3 to 40 seconds) with zero jump seams",
+          "26 studio style presets across Soft, Light on dark, Liquid, Texture, and World categories",
+          "24 curated colour palettes and 9 algorithmic colour harmonies (Smart, Analogous, Hue sweep, Complementary, Triadic, Monochrome, Pastel, Vivid, Dark & deep)",
+          "One-click export to Hex codes, CSS linear-gradient, CSS custom properties, and Tailwind colour scales",
+          "Exact-resolution tiled GPU export up to 4x scale (8K / 10K+) in PNG, JPG, and WebP plus 720p-4K seamless looping video capture",
+          "16 social, wallpaper, and print aspect presets plus custom dimensions (64 to 16384 px)",
+          "Local-first privacy: Favorites stored in browser localStorage with JSON import/export and compressed ?g= URL sharing"
+        ],
+        "softwareVersion": "1.0.0",
+        "license": "https://opensource.org/licenses/MIT"
+      }
+    </script>
+
+    <!-- Structured Data: FAQPage (AI Answer Engine Optimization / GEO) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is ChromaField?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ChromaField is a free, open-source WebGL2 gradient and optical shader studio that runs entirely in your browser. It lets designers and developers craft filmic gradients across six GPU engines (World, Flow, Mesh, Linear, Radial, and Aurora), layer effects like ribbed glass, metallic sheen & relief, halftone, Bayer pixel dithering, and analogue film grain, and export pin-sharp images up to 8K or seamless looping videos without an account or watermark."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What makes ChromaField different from standard CSS gradient generators?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unlike basic CSS linear or radial tools, ChromaField uses a 2-pass WebGL2 RGBA16F GPU shader pipeline with perceptual OKLab and OKLCH colour interpolation, domain-warped fluid noise, interactive multi-point meshes, and resolution-independent optical effects such as cylindrical ribbed glass refraction, sculptural liquid sheen, 8x8 Bayer dithering, and film grain. Every export is rendered at exact pixel resolution rather than upscaled."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between Natural (OKLab) and Vivid (OKLCH) blending?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Natural mode interpolates colours linearly in perceptual OKLab space for soft, realistic, painterly transitions. Vivid mode interpolates along the shortest hue arc in cylindrical OKLCH space, preserving chroma and preventing muddy grey midpoints between contrasting colours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ChromaField export 4K, 5K, or 8K wallpapers and seamless looping videos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. ChromaField includes 16 presets across Social, Wallpaper (4K, 5K, 8K, Ultrawide, iPhone, iPad), and Web & print (Hero 16:9, Open Graph, A4 300 dpi, Poster 2:3), plus custom sizes up to 16384 px. You can export PNG, JPG, or WebP images at 0.5x to 4x scale using tiled GPU rendering, or record seamless real-time looping videos at 720p, 1080p, 1440p, or 4K at 30 or 60 fps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export palettes as CSS, CSS variables, or Tailwind colours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Copy menu inside the Colours panel exports your active palette in four developer-ready formats: raw Hex codes, a CSS gradient declaration, CSS custom properties (--color-1 ...), and a Tailwind colour config object."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ChromaField require an account or upload my designs to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ChromaField runs 100% client-side in your browser using WebGL2. Favorites are stored locally in your browser with full JSON import/export, and shareable links encode the gradient state directly into a compressed ?g= URL parameter without any server-side tracking or storage."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Structured Data: HowTo -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to create and export a filmic WebGL gradient in ChromaField",
+        "description": "Step-by-step workflow to design, style, and export high-resolution filmic gradients or seamless video loops in ChromaField.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Choose a gradient engine or studio preset",
+            "text": "Select one of the 6 GPU modes (World, Flow, Mesh, Linear, Radial, Aurora) using the top bar or keys 1-6, or pick from 26 curated presets in the Styles library."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Sculpt colours and geometry",
+            "text": "Edit stops or drag Mesh colour points directly on the canvas, switch between OKLab (Natural) and OKLCH (Vivid), generate palettes with 9 colour harmonies, or press Space and C to explore variations."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Layer optical and film effects",
+            "text": "Enable analogue film grain, ribbed glass refraction, liquid sheen & relief, halftone dots, pixel mosaic, Bayer dithering, vignette, OKLab colour grading, or seamless loop motion."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Export pin-sharp artwork or video",
+            "text": "Press E to open Export, choose a social, wallpaper, print, or custom resolution, and download PNG, JPG, WebP up to 4x scale or record a seamless looping video."
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Semantic pre-hydration content for static crawlers, screen readers, and AI search engines (replaced on React mount) -->
+      <main style="max-width: 820px; margin: 0 auto; padding: 48px 24px; color: #f3f2ee; font-family: system-ui, sans-serif; line-height: 1.6;">
+        <h1>ChromaField — Free WebGL2 Filmic Gradient &amp; Optical Shader Studio</h1>
+        <p>
+          ChromaField is an independent, browser-based GPU gradient maker inspired by modern filmic and optical shader craft.
+          Design lush, band-free gradients in perceptual OKLab and OKLCH colour spaces, layer physical glass, liquid sheen,
+          halftone, Bayer dithering, and analogue film grain effects, and export exact-resolution 8K images or seamless video loops —
+          completely free with no sign-up, watermark, or cloud upload.
+        </p>
+        <h2>6 Real-Time WebGL2 Gradient Engines</h2>
+        <ul>
+          <li><strong>World</strong>: Infinite multi-layer OKLab noise fields explored by panning directly on the canvas.</li>
+          <li><strong>Flow</strong>: Domain-warped fluid gradients with Smooth, Silk, Ridged, and Billow styles.</li>
+          <li><strong>Mesh</strong>: Interactive multi-point colour meshes with up to 8 draggable canvas handles and reach control.</li>
+          <li><strong>Linear</strong>: Organically warped angled gradients with optional mirrored band repetition.</li>
+          <li><strong>Radial</strong>: Concentric warped radial blooms with a draggable centre and luminous Light on dark compositing.</li>
+          <li><strong>Aurora</strong>: Ethereal angled light curtains glowing over deep dark backgrounds.</li>
+        </ul>
+        <h2>9 Resolution-Independent Optical &amp; Film Effects</h2>
+        <p>
+          Grain (mono &amp; analogue colour), Ribbed Glass refraction, Sheen &amp; Relief metallic specular lighting,
+          Pixel mosaic, Split bands, rotated Halftone print screen, Vignette, 8×8 Bayer Pixel Dither with square gap,
+          OKLab Colour Correction (Hue, Saturation, Brightness), and seamless periodic Motion loops (3–40 s).
+        </p>
+        <h2>Built for Designers &amp; Developers</h2>
+        <p>
+          Includes 26 studio presets, 24 curated palettes, 9 algorithmic colour harmonies, 16 social/wallpaper/print frame presets
+          (up to 8K), clipboard export to Hex, CSS gradient, CSS variables, and Tailwind colours, compressed <code>?g=</code> shareable URLs,
+          and local JSON favorites import/export. See <a href="/llms.txt" style="color: #a3a19b;">/llms.txt</a> and
+          <a href="/llms-full.txt" style="color: #a3a19b;">/llms-full.txt</a> for complete AI-readable documentation.
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

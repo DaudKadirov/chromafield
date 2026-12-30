@@ -1,0 +1,17 @@
+{
+  "name": "ChromaField — WebGL2 Filmic Gradient Studio",
+  "short_name": "ChromaField",
+  "description": "Free browser-based WebGL2 gradient & optical shader studio with OKLab/OKLCH blending, 8K image export, and seamless video loops.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

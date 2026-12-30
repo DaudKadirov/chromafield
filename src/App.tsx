@@ -612,7 +612,7 @@ export default function App() {
     if (favorites.length === 0) return;
     const json = exportFavoritesJson(favorites);
     const blob = new Blob([json], { type: 'application/json' });
-    downloadBlob(blob, 'world-of-gradients-favorites.json');
+    downloadBlob(blob, 'chromafield-favorites.json');
     showToast('Favorites exported');
   }, [favorites, showToast]);
 

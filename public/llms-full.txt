@@ -1,0 +1,89 @@
+# ChromaField — Complete Feature & Technical Reference
+
+URL: https://chromafield.vercel.app/
+Category: Browser-Based WebGL2 Filmic Gradient & Optical Shader Studio
+Pricing: 100% Free, Open Source (MIT), No Sign-Up, No Watermarks
+Privacy: 100% Client-Side GPU Rendering (zero server uploads)
+
+## Overview
+
+ChromaField is an independent, browser-native WebGL2 shader studio built for visual designers, UI engineers, creative directors, and motion artists who want film-grade gradients with physical optical texture and exact-resolution exports. Inspired by contemporary filmic gradient and colour-science tools, ChromaField combines a 2-pass RGBA16F WebGL2 rendering pipeline with a fast, distraction-free dark studio interface.
+
+## 6 Procedural WebGL2 Gradient Engines
+
+1. **World** (Shortcut `1`):
+   - Each colour in the palette (2–12 layers) forms an independent domain-warped noise field blended smoothly in perceptual OKLab space.
+   - Controls: Scale (0.3–4), Warp (0–3), Softness (0%–100%), Direction (0°–360°), Stretch (0%–100%), Glow (0%–100%), Contrast (0.5–2.2).
+   - Drag the canvas to pan infinitely through the procedural colour world.
+
+2. **Flow** (Shortcut `2`):
+   - Multi-octave simplex fBm with 2-stage fluid domain warping.
+   - 4 sub-styles: Smooth, Silk, Ridged (metallic veins), and Billow (soft organic clouds).
+   - Controls: Scale (0.1–4), Flow (0–3), Detail (1–6 octaves), Contrast (0.2–3), plus Palette or Light on dark compositing.
+
+3. **Mesh** (Shortcut `3`):
+   - Interactive colour splat mesh with 1 to 8 colour points directly draggable on the canvas, each with its own colour and Reach radius (0.08–1.6).
+   - Controls: Softness (0.3–2.5), Flow (0–3), Wavelength (0.1–3), and canvas handle visibility toggle.
+
+4. **Linear** (Shortcut `4`):
+   - Directional linear bands sculpted by organic wave distortion with optional mirrored repetition.
+   - Controls: Angle (0°–360°), Repeat (off or 2–12), Flow (0–3), Wavelength (0.1–3), Contrast (0.2–3), and Palette / Light on dark compositing.
+
+5. **Radial** (Shortcut `5`):
+   - Concentric noise-warped radial blooms radiating from a draggable centre point on the canvas.
+   - Controls: Size (0.1–4), Repeat (off or 2–12), Flow (0–3), Wavelength (0.1–3), Contrast (0.2–3), and Palette / Light on dark compositing.
+
+6. **Aurora** (Shortcut `6`):
+   - Luminous angled light curtain / ribbon glowing over dark backgrounds (defaults to Light on dark compositing).
+   - Controls: Angle (0°–360°), Beam width (0.03–1.5), Flow (0–3), Wavelength (0.1–3), Contrast (0.2–3).
+
+## Colour Engine, Harmonies & Palettes
+
+- **Interpolation Spaces**:
+  - `Natural` (OKLab): Soft, perceptually uniform painterly blends.
+  - `Vivid` (OKLCH): Shortest-arc cylindrical hue interpolation preventing muddy grey midtones.
+- **Transitions**: Smooth Hermite interpolation or crisp anti-aliased stepped transitions (`Smooth transitions` switch).
+- **Light Section** (Flow, Linear, Radial, Aurora): Switch between `Palette` and `Light on dark` with custom `Background` hex colour and `Glow` gamma (0.3–4.0).
+- **9 Algorithmic Harmonies**: Smart (recommended), Analogous, Hue sweep, Complementary, Triadic, Monochrome, Pastel, Vivid, Dark & deep — all respecting locked colour stops.
+- **24 Curated Palettes**: Neon Reef, Lagoon, Golden Hour, Midnight Bloom, Dusk, Ultraviolet, Glacier, Amber, Forest, Coral Reef, Lavender, Peach, Mint, Desert, Neon, Holo, Graphite, Bordeaux, Sapphire, Citrus, Sunset, Risograph, Aurora, Vintage.
+- **Developer Copy Formats**: Hex codes, CSS linear-gradient, CSS custom properties (`--color-*`), Tailwind colour object.
+
+## 9 Resolution-Independent Effects & Seamless Motion
+
+1. **Grain**: Analogue film emulsion grain (`Amount` 0–100%, `Grain size` 0.5–5, `Colour grain` toggle for RGB film look).
+2. **Ribbed glass**: Cylindrical fluted glass refraction (`Ribs` 3–120, `Refraction` 0–150%, `Shadow` 0–100%, `Angle` 0°–180°).
+3. **Sheen & relief**: Sculptural finite-difference surface normals with dual-lobe satin/chrome specular highlights (`Strength`, `Relief`, `Shine` 0–100%).
+4. **Pixel**: Resolution-locked square mosaic (`Pixel size` 4–120 px).
+5. **Split**: Architectural vertical band slicing (`Bands` 2–12, `Shift` 0–150%).
+6. **Halftone**: Rotated 22.5° print halftone dot screen (`Dot size` 6–80 px).
+7. **Vignette**: Smooth linear-space radial edge darkening (`Strength` 0–100%, `Reach` 0.4–2).
+8. **Pixel dither**: Ordered 8×8 Bayer dither grid (`Cell size` 2–48 px, `Tones` 2–8, `Gap` 0–60%).
+9. **Colour correction** (always available): Perceptual OKLab grading (`Hue` -180° to +180°, `Saturation` 0–200%, `Brightness` -0.4 to +0.4).
+10. **Motion**: Seamless circular-orbit loop animation (`Loop length` 3–40 s, `Intensity` 5–100%) with zero jump seams at loop boundaries.
+
+## 26 Built-In Studio Presets
+
+- **Soft (6)**: Haze, Peach, Holographic, Spring, Sunset, Blossom
+- **Light on dark (4)**: Aurora, Northern Lights, Neon, Midnight Sun
+- **Liquid (4)**: Liquid Chrome, Molten Gold, Silk, Ocean
+- **Texture (4)**: Ribbed Glass, Louvres, Pixel Sky, Risograph
+- **World (8)**: Neon Reef, Lagoon, Kingfisher, Electric Orchid, Desert Dusk, Deep Current, Gilded Violet, Rosewater
+
+## 16 Frame Presets & Exact-Resolution Export
+
+- **Social**: Instagram post (1080×1350), Square (1080×1080), Story / Reel (1080×1920), YouTube thumbnail (1280×720), X header (1500×500), LinkedIn banner (1584×396)
+- **Wallpaper**: Desktop 4K (3840×2160), Desktop 5K (5120×2880), Desktop 8K (7680×4320), Ultrawide (5120×2160), iPhone (1290×2796), iPad (2048×2732)
+- **Web & print**: Hero 16:9 (2560×1440), Open Graph (1200×630), A4 · 300 dpi (2480×3508), Poster 2:3 (4000×6000)
+- **Custom**: Any dimension from 64 to 16384 px with one-click orientation swap.
+- **Image Export**: `0.5×`, `1×`, `2×`, `3×`, `4×` scale via automatic overlap-padded tiled GPU rendering in PNG, JPG, and WebP, plus clipboard copy.
+- **Video Loop Export**: Real-time seamless video recording at 720p, 1080p, 1440p, or 4K; 3–40 s loops; 1, 2, or 3 loop repeats; 30 or 60 fps.
+
+## Keyboard Shortcuts
+
+- `G`: Generate everything | `Space`: New shape | `C`: New colours | `1–6`: Switch gradient mode | `P`: Toggle motion
+- `S`: Save to favorites | `E`: Open Export | `Cmd/Ctrl+Z`: Undo | `Shift+Cmd/Ctrl+Z`: Redo
+- `Drag`: Pan/explore | `Scroll`: Zoom towards cursor | `+`/`-`: Zoom | `0`: Reset view | `F`: Frame mask | `H`: Focus mode | `[` / `]`: Toggle Library / Settings | `?`: Keyboard shortcuts
+
+## Technical Architecture
+
+Built with React 19, TypeScript, Vite, and raw WebGL2 (GLSL ES 3.00). Uses a 2-pass per-mode FBO rendering pipeline (lazily compiled mode shaders outputting linear RGB + height into an `RGBA16F` half-float framebuffer, followed by a shared post-processing shader for 4-tap `Sheen & relief` normals, optical refraction, print effects, and film grain). URL state sharing uses `fflate` raw deflate + base64url encoding (`?g=2.<payload>`).
