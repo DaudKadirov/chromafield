@@ -51,8 +51,8 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://chromafield.vercel.app/sitemap.xml
+Sitemap: https://chromafield-studio.vercel.app/sitemap.xml
 
 # AI-readable structured documentation
-# https://chromafield.vercel.app/llms.txt
-# https://chromafield.vercel.app/llms-full.txt
+# https://chromafield-studio.vercel.app/llms.txt
+# https://chromafield-studio.vercel.app/llms-full.txt

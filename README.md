@@ -2,6 +2,8 @@
 
 **Free WebGL2 filmic gradient & optical shader studio in your browser.**
 
+Live studio: **https://chromafield-studio.vercel.app**
+
 ChromaField is an independent, local-first creative studio inspired by modern filmic colour science and tactile glass/print design tools. Everything renders live on your GPU via a 2-pass WebGL2 `RGBA16F` shader pipeline — with perceptual OKLab/OKLCH blending, exact-resolution tiled exports up to 8K+, and seamless looping video capture.
 
 ---

@@ -1,6 +1,6 @@
 # ChromaField — Complete Feature & Technical Reference
 
-URL: https://chromafield.vercel.app/
+URL: https://chromafield-studio.vercel.app/
 Category: Browser-Based WebGL2 Filmic Gradient & Optical Shader Studio
 Pricing: 100% Free, Open Source (MIT), No Sign-Up, No Watermarks
 Privacy: 100% Client-Side GPU Rendering (zero server uploads)
